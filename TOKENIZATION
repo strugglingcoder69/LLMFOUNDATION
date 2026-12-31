@@ -1,0 +1,11 @@
+Block 1 — Tokenization
+What is tokenization?
+Why do LLMs use tokens instead of words?
+Byte Pair Encoding (BPE).
+WordPiece.
+SentencePiece.
+Vocabulary and token IDs
+Special tokens.
+Multilingual, code and emoji tokenization.
+Context window and token efficiency.
+
